@@ -13,7 +13,7 @@ A **beautiful, interactive Pokédex** with **1,025+ Pokémon** scraped from poke
 - Built with **Streamlit** – runs locally in seconds & deployable for free!
 
 Live Demo (when you deploy):  
-https://your-username-pokemon-pokedex.streamlit.app
+https://legendarypokemonpokedex.streamlit.app
 
 ---
 
