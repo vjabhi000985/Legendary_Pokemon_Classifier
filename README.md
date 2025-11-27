@@ -1,6 +1,6 @@
 # Ultimate Pokémon Pokédex + Legendary AI  
 
-![Pokédex Preview](https://i.imgur.com/0jY9g2k.png)
+![Pokédex Preview](https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fi%2F3tm71ghf3ih3se5rtz0a.png)
 
 A **beautiful, interactive Pokédex** with **1,025+ Pokémon** scraped from pokemondb.net, featuring:
 
