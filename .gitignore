@@ -1,0 +1,8 @@
+complete-pandas-tutorial/
+venv/
+
+.ipynb_checkpoints/
+
+bios_new.csv
+cardekho_dataset.csv 
+pokemon.csv 
